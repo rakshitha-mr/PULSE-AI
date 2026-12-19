@@ -1,0 +1,17 @@
+
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated ECG signal files
+Deployment/Scaled_1DLead_*.csv
+
+# Generated ECG scaling files
+Deployment/Scaled_1DLead_*.csv
